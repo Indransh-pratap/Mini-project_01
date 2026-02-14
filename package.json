@@ -1,0 +1,23 @@
+{
+  "name": "Mp_01",
+  "version": "1.0.0",
+  "description": "backend for the smalll project",
+  "keywords": [
+    "mp_01"
+  ],
+  "homepage": "https://github.com/Indransh-pratap/Mini-project_01#readme",
+  "bugs": {
+    "url": "https://github.com/Indransh-pratap/Mini-project_01/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Indransh-pratap/Mini-project_01.git"
+  },
+  "license": "ISC",
+  "author": "indransh_pratap",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
